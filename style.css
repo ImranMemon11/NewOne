@@ -1,0 +1,76 @@
+.container{
+    display: flex;
+    background-color:   #28A7FF;
+    justify-content: space-between;
+    height: 90px;
+    
+}
+
+.navbar{
+    display: flex;
+    justify-content: right;
+    list-style: none;
+    
+    
+}
+
+.search{
+
+    display: flex;
+    padding: 25px;
+    border: 1px solid lightcoral;
+    border: hidden;
+    
+    
+}
+
+.login{
+    display: flex;
+    border: 1px solid lightcoral;
+    background-color: white;
+    color: #28A7FF;
+    margin: 22px;
+    padding: 11px;
+    border-radius: 5px;
+}
+
+.Register{
+    display: flex;
+    border: 1px solid lightcoral;
+    background-color: white;
+    border-radius: 5px;
+    color: #28A7FF;
+    margin: 22px;
+    padding: 11px;
+}
+
+.img{
+    display: flex;
+    border: 1px solid black;
+    border: hidden;
+    justify-content: space-evenly;
+    line-height: 1px;
+
+}
+
+
+
+
+footer {
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+footer a {
+  color: #00bcd4;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
